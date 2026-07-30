@@ -1,0 +1,11 @@
+- RSS feed
+- Email list
+- Links
+    - itch, linkedin, github
+- Tags
+    - Software
+    - Art
+    - Thoughts
+    - Blurbs
+- Main page:
+    Links at top, then tags, then previews by most recent
